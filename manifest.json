@@ -1,0 +1,23 @@
+[
+  {
+    "manifestVersion": 2,
+    "deprecated": false,
+    "name": "OpenSubtitles FR",
+    "description": "Sous-titres français depuis OpenSubtitles, par épisode",
+    "id": "opensubtitles-fr",
+    "version": "0.1.0",
+    "type": "subtitle",
+    "accuracy": "medium",
+    "icon": "https://www.opensubtitles.com/favicon.ico",
+    "media": "sub",
+    "languages": ["FR"],
+    "code": "https://raw.githubusercontent.com/Nicolas-Dumas/hayase-opensubtitles-fr/main/opensubtitles-fr.js",
+    "options": {
+      "apiKey": {
+        "type": "string",
+        "description": "Clé API OpenSubtitles (compte opensubtitles.com > Consumers/API)",
+        "default": ""
+      }
+    }
+  }
+]
