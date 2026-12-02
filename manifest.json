@@ -11,7 +11,7 @@
     "icon": "https://www.opensubtitles.com/favicon.ico",
     "media": "sub",
     "languages": ["FR"],
-    "code": "https://raw.githubusercontent.com/Nicolas-Dumas/hayase-opensubtitles-fr/main/opensubtitles-fr.js",
+    "code": "https://raw.githubusercontent.com/Nicolas-Dumas/hayase-opensubtitles/main/opensubtitles-fr.js",
     "options": {
       "apiKey": {
         "type": "string",
